@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <rect width="800" height="420" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="84" x2="800" y2="84"/><line x1="0" y1="168" x2="800" y2="168"/>
+    <line x1="0" y1="252" x2="800" y2="252"/><line x1="0" y1="336" x2="800" y2="336"/>
+    <line x1="160" y1="0" x2="160" y2="420"/><line x1="320" y1="0" x2="320" y2="420"/>
+    <line x1="480" y1="0" x2="480" y2="420"/><line x1="640" y1="0" x2="640" y2="420"/>
+  </g>
+  <rect x="552" y="100" width="96" height="80" rx="12" fill="none" stroke="#f59e0b" stroke-width="2.5"/><line x1="552" y1="124" x2="648" y2="124" stroke="#f59e0b" stroke-width="2"/><circle cx="576" cy="148" r="6" fill="#ef4444"/><circle cx="600" cy="148" r="6" fill="#f59e0b"/><circle cx="624" cy="148" r="6" fill="#f59e0b"/>
+  <rect x="48" y="210" width="185" height="28" rx="14" fill="#f59e0b" fill-opacity="0.2" stroke="#ef4444" stroke-opacity="0.5"/>
+  <text x="140" y="229" font-family="monospace" font-size="12" font-weight="bold" fill="#ef4444" text-anchor="middle">HOSPITALITY • SAAS</text>
+  <text x="48" y="284" font-family="sans-serif" font-size="36" font-weight="bold" fill="#f8fafc">Restaurant &amp; Deals</text>
+  <text x="48" y="320" font-family="sans-serif" font-size="18" fill="#94a3b8">Multi-Role Reservations &amp; Subscriptions</text>
+</svg>

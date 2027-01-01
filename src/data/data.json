@@ -1,60 +1,100 @@
 {
   "Header": {
-    "title": "Be ready to turn your ideas into reality",
-    "paragraph": "I am passionate about building excellent web apps and websites that improves the lives of those around me. I specialize in creating any type of websites or web apps for clients which can be individuals and start-up ,bussinesse,portfolios all the way to large enterprise corporations."
+    "title": "Full Stack & Gen AI Developer",
+    "paragraph": "Software Engineer with 5 years of experience designing, developing, and delivering scalable web applications, Generative AI (GenAI), Model Context Protocol (MCP), AI agent workflows, and responsible AI guardrails."
   },
   "About": {
-    "paragraph": "I am Akash Kumar Kushwaha,Frontend web developer,working in web development.If you have a project releted to the web apps or websites and your project needs with present time upgradation then my profession will comes in picture for you.My profession is to build websites more faster,responsive,and more functional with all types of services, according to your requirement it can be more animated eye catching with simplicity also.My aim is to provide services which can provide satisfaction for your project when i hand over it to you.",
+    "paragraph": "I am Akash Kushwaha, a Team Lead (Full Stack & Gen AI) with 5 years of experience building scalable, high-quality software solutions. Currently leading engineering at Reyna Solutions, I own HLD, LLD, System Design, client communication, and team management alongside AI engineering using RAG, LangChain, LangGraph, MCP, and LangSmith guardrails. Previously at Webbrains Technologies and Codemastr apps, I have delivered end-to-end solutions across healthcare AI, e-commerce, microservices, and cloud platforms.",
     "Why": [
-      "Lorem ipsum dolor",
-      "Tempor incididunt",
-      "Lorem ipsum dolor",
-      "Incididunt ut labore"
+      "5 Years of Full Stack & Gen AI Experience",
+      "LangChain, LangGraph, RAG & MCP Workflows",
+      "Node.js, FastAPI, Spring Boot, React & Next.js",
+      "AWS, GCP, Docker, PostgreSQL & pgvector"
     ],
     "Why2": [
-      "Aliquip ex ea commodo",
-      "Lorem ipsum dolor",
-      "Exercitation ullamco",
-      "Lorem ipsum dolor"
+      "Reyna Solutions — Team Lead (Full Stack & Gen AI) (05/2024 - Present)",
+      "Webbrains Technologies — Full Stack / Gen AI Developer (02/2023 - 05/2024)",
+      "Codemastr apps — Full Stack Developer (08/2021 - 02/2023)",
+      "BE (Computer Engineering), Vadodara Institute Of Engineering (2018 - 2022)"
     ]
   },
   "Gallery": [
     {
-      "title": "Project Title",
+      "title": "Web3 & Global Remittance",
       "largeImage": "img/portfolio/01-large.jpg",
       "smallImage": "img/portfolio/01-small.jpg"
+    },
+    {
+      "title": "Restaurant Booking & Deal Management",
+      "largeImage": "img/portfolio/02-large.jpg",
+      "smallImage": "img/portfolio/02-small.jpg"
+    },
+    {
+      "title": "Real Estate & Data Processing",
+      "largeImage": "img/portfolio/03-large.jpg",
+      "smallImage": "img/portfolio/03-small.jpg"
+    },
+    {
+      "title": "Jewelry E-commerce",
+      "largeImage": "img/portfolio/04-large.jpg",
+      "smallImage": "img/portfolio/04-small.jpg"
+    },
+    {
+      "title": "Diamond E-commerce & Data Sync",
+      "largeImage": "img/portfolio/05-large.jpg",
+      "smallImage": "img/portfolio/05-small.jpg"
+    },
+    {
+      "title": "AI Chatbot",
+      "largeImage": "img/portfolio/06-large.jpg",
+      "smallImage": "img/portfolio/06-small.jpg"
+    },
+    {
+      "title": "Survey Management & Analytics",
+      "largeImage": "img/portfolio/07-large.jpg",
+      "smallImage": "img/portfolio/07-small.jpg"
+    },
+    {
+      "title": "Telecom Biometric Validation",
+      "largeImage": "img/portfolio/08-large.jpg",
+      "smallImage": "img/portfolio/08-small.jpg"
+    },
+    {
+      "title": "Healthcare AI & Real-Time Nutrition Monitoring",
+      "largeImage": "img/portfolio/09-large.jpg",
+      "smallImage": "img/portfolio/09-small.jpg"
     }
   ],
   "Services": [
     {
       "icon": "fa fa-wordpress",
-      "name": "Web Apps",
-      "text": "Provides web apps for your bussiness or any types of services as eCommerce."
+      "name": "Gen AI & AI Agents",
+      "text": "Building intelligent workflows with OpenAI API, LangChain, LangGraph, RAG, MCP servers, tool calling, and AI guardrails."
     },
     {
       "icon": "fa fa-cart-arrow-down",
-      "name": "Portfolios",
-      "text": "Portfolios for you by which you can describe yourself others properly."
+      "name": "Full Stack Web Apps",
+      "text": "End-to-end development using React.js, Next.js 15, TypeScript, Node.js (Fastify/Express), FastAPI, and Java Spring Boot."
     },
     {
       "icon": "fa fa-cloud-download",
-      "name": "Small websites",
-      "text": "Provides websites which can gives information about your services"
+      "name": "Cloud & Microservices",
+      "text": "Scalable distributed backends with AWS (S3, SNS, SQS, Serverless), GCP, Docker, Socket.IO, and Bull Queues."
     },
     {
       "icon": "fa fa-language",
-      "name": "Frontend upgradation requirement",
-      "text": "If you want changes in ypur existing project then we can do it for you."
+      "name": "Vector Search & Data",
+      "text": "Semantic search, hybrid search, and reranking with pgvector, Elasticsearch, PostgreSQL, Prisma ORM, Redis, and MongoDB."
     },
     {
       "icon": "fa fa-plane",
-      "name": "Cheapest Cost",
-      "text": "I provide these all services in very low cost which be will you seems like neglisible."
+      "name": "Voice & Healthcare AI",
+      "text": "Speech-to-Text (STT) automation, CGM and wearable integrations, and real-time AI-driven health and dental workflows."
     },
     {
       "icon": "fa fa-pie-chart",
-      "name": "Animated",
-      "text": "According to your requirements your project can be animated,eye comfortable and attractive."
+      "name": "E-Commerce & Web3",
+      "text": "High-volume marketplaces, Stripe and Twilio integrations, and decentralized Web3 payment processing platforms."
     }
   ],
   "Testimonials": [
@@ -112,33 +152,34 @@
     }
   ],
   "Contact": {
-    "address": "Marutinandan B.H,Near Sardar Estate,Waghodia,Vadodara,390019,Gujarat,India",
+    "address": "Vadodara, Gujarat, India",
     "phone": "+91 7985350928",
     "email": "akashkr.kushwaha563@gmail.com",
     "facebook": "https://www.facebook.com/profile.php?id=100015886200260",
     "twitter": "https://www.linkedin.com/in/akash-kushwaha-957b7b1b4/",
-    "youtube": "https://www.instagram.com/akashkr.563/"
+    "youtube": "https://www.instagram.com/akashkr.563/",
+    "github": "https://github.com/akash757"
   },
   "Features": [
     {
       "icon": "fa fa-comments-o",
-      "title": "More Speed",
-      "text": "Very low times in loading and no lagging while interacting ."
+      "title": "Generative AI & Agents",
+      "text": "RAG, LangChain, LangGraph, MCP servers, tool calling, and AI guardrails with LangSmith."
     },
     {
       "icon": "fa fa-bullhorn",
-      "title": "Responsive",
-      "text": "The layouts will work on any device with responsive Features."
+      "title": "Full Stack Development",
+      "text": "React.js, Next.js 15, TypeScript, Node.js (Fastify/Express), FastAPI, and Spring Boot."
     },
     {
       "icon": "fa fa-group",
-      "title": "Single Page Application",
-      "text": "It will not take time from routing one page to another."
+      "title": "Microservices & Cloud",
+      "text": "Scalable systems with AWS (S3, SNS, SQS, Serverless), GCP, Docker, Redis, and Bull Queues."
     },
     {
       "icon": "fa fa-magic",
-      "title": "Attractive",
-      "text": "The design will be attractive as the clients want with more attractive designs."
+      "title": "Vector Search & Data",
+      "text": "PostgreSQL, pgvector, Elasticsearch, hybrid search, reranking, Prisma ORM, and MongoDB."
     }
   ]
 }

@@ -1,11 +1,16 @@
 {
   "name": "landingpage-react-template",
   "private": true,
+  "proxy": "http://localhost:5000",
   "dependencies": {
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.3.2",
     "@testing-library/user-event": "^7.1.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
     "emailjs-com": "^2.6.4",
+    "express": "^5.3.0",
+    "nodemailer": "^11.4.1",
     "react": "^17.0.1",
     "react-dom": "^17.0.1",
     "react-scripts": "^4.0.2",
@@ -13,6 +18,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
+    "server": "node server/index.js",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
@@ -31,5 +37,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "postcss-safe-parser": {
+      "postcss": "^8.4.49"
+    }
   }
 }
